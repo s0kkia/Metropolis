@@ -1,8 +1,8 @@
 {
-  "version": "3.0",
-  "versionName": "3.0",
-  "versionCode": 30,
-  "url": "https://github.com/s0kkia/Metropolis/releases/download/v3.0/MoscowMetro-3.0.apk",
-  "changelog": "• Автор приложения — Павлов Роман\n• Новый раздел «О программе»\n• Автопроверка обновлений при запуске\n• Обновление по воздуху с GitHub в один тап\n• Кнопка «Проверить обновление» в меню\n• Версия 3.0 (versionCode 30)",
-  "published_at": "2026-11-23T00:00:00Z"
+  "version": "3.1",
+  "versionName": "3.1",
+  "versionCode": 31,
+  "url": "https://github.com/s0kkia/Metropolis/releases/download/v3.1/MoscowMetro-3.1.apk",
+  "changelog": "• Новая функция «Место встречи!»: умный подбор станции метро для 2–5 друзей\n• Время в пути, пересадки, загрузка линий, топ-5 вариантов и карта\n• ВАЖНО: 3.1 подписана новым ключом — перед обновлением с 3.0 удалите старую версию приложения\n• Версия 3.1 (versionCode 31)",
+  "published_at": "2026-12-21T00:00:00Z"
 }
